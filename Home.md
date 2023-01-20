@@ -8,8 +8,8 @@ A port of [NetBSD](http://www.netbsd.org/) to the [m88k](http://en.wikipedia.org
 Status (7/12/2008)
 ------------------
 
-*   [MVME 187 #1 almost boots GENERIC kernel with NFS root](/NetBSD/wiki/MVME187_1BootStatus)
-*   [MVME 187 #2 almost boots GENERIC kernel with NFS root](/NetBSD/wiki/MVME187_2BootStatus) (doesn't recognize SCSI disk - note 66MHz vs 50MHz with other boards)
+*   [[MVME 187 #1 almost boots GENERIC kernel with NFS root | MVME187_1BootStatus]]
+*   [[MVME 187 #2 almost boots GENERIC kernel with NFS root | MVME187_2BootStatus]] (doesn't recognize SCSI disk - note 66MHz vs 50MHz with other boards)
 
 Status (6/2/2008)
 -----------------
